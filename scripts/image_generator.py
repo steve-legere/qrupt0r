@@ -3,10 +3,11 @@ import sys
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 
-BENIGN_FILE = "./res/benign.txt"
-MALICIOUS_FILE = "./res/malicious.txt"
-OUTPUT_DIR = "../test/"
-QRC_SCRIPT = "./qrupt0r.py"
+BASE_DIR = Path(__file__).resolve().parent
+QRC_SCRIPT = BASE_DIR / "qrupt0r.py"
+BENIGN_FILE = BASE_DIR / "res" / "benign.txt"
+MALICIOUS_FILE = BASE_DIR / "res" / "malicious.txt"
+OUTPUT_DIR = BASE_DIR / "test"
 
 MAX_WORKERS = 8  # tweak this (start with 4–8)
 
