@@ -290,11 +290,8 @@ def validate_inputs(
         logger.warning("Submodule size of 1 may not bypass QR code detection")
 
     if not (
-        isinstance(error_level, str)
-        and len(error_level) == 1
-        and error_level.upper() in EC_MAP
+        isinstance(error_level, str) and len(error_level) == 1 and error_level in EC_MAP
     ):
-        # safe: .upper() is guarded by isinstance()
         logger.error(f"Invalid error level: {error_level}")
         raise typer.Exit(code=1)
 
@@ -364,6 +361,12 @@ def create(
     if not silent:
         print_banner()
 
+    if isinstance(error_level, str):
+        error_level = error_level.upper()
+    else:
+        logger.error("Error level must be a string")
+        raise typer.Exit(code=1)
+
     if force:
         logger.warning("Force output is enabled - this may break functionality")
 
@@ -378,7 +381,6 @@ def create(
             output_path,
         )
         logger.debug("create() passed input validation")
-        error_level = error_level.upper()
 
     qr1 = create_qr_code(primary_url, error_level, module_size, border_size)
     qr2 = create_qr_code(overlay_url, error_level, module_size, border_size)
