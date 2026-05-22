@@ -179,9 +179,10 @@ def get_xor_result(map1: list[list[int]], map2: list[list[int]]) -> list[list[in
         raise typer.Exit(code=1)
 
     if (len(map1), len(map1[0])) != (len(map2), len(map2[0])):
-        logger.warning(
+        logger.error(
             "XOR operation on two different QR code sizes will likely break functionality"
         )
+        raise ValueError("XOR operation on two different QR code sizes")
 
     if map1 == map2:
         logger.warning("Overlaying duplicate QR codes")

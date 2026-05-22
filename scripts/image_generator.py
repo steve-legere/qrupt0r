@@ -5,7 +5,7 @@ from pathlib import Path
 
 BENIGN_FILE = "./res/benign.txt"
 MALICIOUS_FILE = "./res/malicious.txt"
-OUTPUT_DIR = "./test/"
+OUTPUT_DIR = "../test/"
 QRC_SCRIPT = "./qrupt0r.py"
 
 MAX_WORKERS = 8  # tweak this (start with 4–8)

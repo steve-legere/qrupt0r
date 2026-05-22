@@ -5,6 +5,7 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 from email.mime.image import MIMEImage
 from email.mime.multipart import MIMEMultipart
 from email.mime.text import MIMEText
+from html import escape
 from pathlib import Path
 
 import boto3
@@ -15,7 +16,7 @@ FROM_EMAIL = ""
 TO_EMAIL = ""
 PROFILE_NAME = "ses-sender"
 
-IMAGE_DIR = "./test/"
+IMAGE_DIR = "../test/"
 CONFIG_SET = "default_config_set"
 
 # Performance tuning
@@ -48,7 +49,8 @@ rate_limiter = RateLimiter(MAX_EMAILS_PER_SECOND)
 
 def create_message(image_path: Path):
     filename = image_path.name
-    subject = f"QR Payload: {filename}"
+    safe_filename = escape(filename)
+    subject = f"QR Payload: {safe_filename}"
 
     msg = MIMEMultipart("related")
     msg["Subject"] = subject
@@ -61,7 +63,7 @@ def create_message(image_path: Path):
     html_body = f"""
     <html>
       <body>
-        <p>QR Code: {filename}</p>
+        <p>QR Code: {safe_filename}</p>
         <img src="cid:image1">
       </body>
     </html>
@@ -78,7 +80,7 @@ def create_message(image_path: Path):
 
     img = MIMEImage(img_data, _subtype=mime_type.split("/")[1])
     img.add_header("Content-ID", "<image1>")
-    img.add_header("Content-Disposition", "inline", filename=filename)
+    img.add_header("Content-Disposition", "inline", filename=safe_filename)
 
     msg.attach(img)
 
