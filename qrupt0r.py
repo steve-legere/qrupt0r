@@ -71,7 +71,7 @@ def create_qr_code(
     text: str,
     error_level: str = DEFAULTS["EC"],
     module_size=DEFAULTS["module"],
-    border_size=DEFAULTS["submodule"],
+    border_size=DEFAULTS["border"],
     version: int = None,
 ) -> qrcode.QRCode:
     """
