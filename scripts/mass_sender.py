@@ -16,7 +16,10 @@ FROM_EMAIL = ""
 TO_EMAIL = ""
 PROFILE_NAME = "ses-sender"
 
-IMAGE_DIR = "../test/"
+SCRIPT_DIR = Path(__file__).resolve().parent
+BASE_DIR = SCRIPT_DIR.parent
+
+IMAGE_DIR = BASE_DIR / "test"
 CONFIG_SET = "default_config_set"
 
 # Performance tuning

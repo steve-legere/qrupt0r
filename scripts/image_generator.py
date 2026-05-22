@@ -3,7 +3,8 @@ import sys
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 
-BASE_DIR = Path(__file__).resolve().parent
+SCRIPT_DIR = Path(__file__).resolve().parent
+BASE_DIR = SCRIPT_DIR.parent
 QRC_SCRIPT = BASE_DIR / "qrupt0r.py"
 BENIGN_FILE = BASE_DIR / "res" / "benign.txt"
 MALICIOUS_FILE = BASE_DIR / "res" / "malicious.txt"
