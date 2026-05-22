@@ -6,8 +6,8 @@ from pathlib import Path
 SCRIPT_DIR = Path(__file__).resolve().parent
 BASE_DIR = SCRIPT_DIR.parent
 QRC_SCRIPT = BASE_DIR / "qrupt0r.py"
-BENIGN_FILE = BASE_DIR / "res" / "benign.txt"
-MALICIOUS_FILE = BASE_DIR / "res" / "malicious.txt"
+BENIGN_FILE = BASE_DIR / "resources" / "benign.txt"
+MALICIOUS_FILE = BASE_DIR / "resources" / "malicious.txt"
 OUTPUT_DIR = BASE_DIR / "test"
 
 MAX_WORKERS = 8  # tweak this (start with 4–8)
