@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="img/banner.png" alt="qrupt0r banner" width="500"/>
+  <img src="images/banner.png" alt="qrupt0r banner" width="500"/>
 </p>
 
 <p align="center">
@@ -115,8 +115,8 @@ python qrupt0r.py -o example-full.png https://www.example.com/3 https://www.exam
 ```
 
 <p align="center">
-  <img src="img/example-partial.png" alt="Partial Difference Example" width="300" style="margin-right: 20px;" />
-  <img src="img/example-full.png" alt="Full Difference Example" width="300" />
+  <img src="images/example-partial.png" alt="Partial Difference Example" width="300" style="margin-right: 20px;" />
+  <img src="images/example-full.png" alt="Full Difference Example" width="300" />
 </p>
 
 <p align="center">

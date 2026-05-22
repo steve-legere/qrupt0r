@@ -21,7 +21,7 @@ from qrcode.constants import (
     ERROR_CORRECT_Q,
 )
 
-from logger import setup_logging, logger
+from resources.logger import setup_logging, logger
 
 NAME = "qrupt0r"
 VERSION = "1.0.5"
