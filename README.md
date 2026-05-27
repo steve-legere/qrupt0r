@@ -17,6 +17,10 @@ decode the base URL. This allows attackers to embed a benign URL into a maliciou
 This project is designed for **security research, testing, and educational purposes**, particularly for evaluating how
 QR code scanners and security systems handle ambiguous or adversarial inputs.
 
+<p align="center">
+  <img src="images/qrupt0r.png" alt="Example qrupt0r output" width="350"/>
+</p>
+
 ---
 
 ## 🧠 How it Works
