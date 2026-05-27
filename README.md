@@ -11,8 +11,8 @@
 **qrupt0r** is a Python commandline tool that combines two URLs or character strings into a single
 *dual-module QR code*.  
 These dual-module QR codes will produce **different decoding results depending on scan conditions** (e.g., distance,
-resolution, or scanning method). Under ideal conditions, QR decoders will decode an embedded URL, and smartphones will
-decode the base URL. This allows attackers to embed a benign URL into a QR code to bypass security scanners.
+resolution, or scanning method). Under ideal conditions, QR decoders will decode the embedded URL, and smartphones will
+decode the base URL. This allows attackers to embed a benign URL into a malicious QR code to bypass security scanners.
 
 This project is designed for **security research, testing, and educational purposes**, particularly for evaluating how
 QR code scanners and security systems handle ambiguous or adversarial inputs.
