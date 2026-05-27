@@ -8,7 +8,7 @@
 
 ## 🔍 Overview
 
-**qrupt0r** is a Python commandline tool that combines two URLs or character strings into a single
+A Python commandline tool that combines two URLs or character strings into a single
 *dual-module QR code*.  
 These dual-module QR codes will produce **different decoding results depending on scan conditions** (e.g., distance,
 resolution, or scanning method). Under ideal conditions, QR decoders will decode the embedded URL, and smartphones will
