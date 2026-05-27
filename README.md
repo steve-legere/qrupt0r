@@ -144,7 +144,7 @@ python qrupt0r.py -o example-full.png https://www.example.com/3 https://www.exam
 
 Based on published research:
 
-> Chou, K.-C., & Wang, R.-Z. (2024). Dual-Message QR Codes. Sensors, 24(10), 3055.
+> Chou, K.-C., & Wang, R.-Z. (2024). Dual-Message QR Codes. Sensors, 24(10), 3055.  
 > https://doi.org/10.3390/s24103055
 
 ---
