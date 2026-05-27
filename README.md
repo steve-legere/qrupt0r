@@ -20,6 +20,11 @@ QR code scanners and security systems handle ambiguous or adversarial inputs.
 <p align="center">
   <img src="images/qrupt0r.png" alt="Example qrupt0r output" width="350"/>
 </p>
+<p align="center">
+  <sub>
+    Example (benign) dual-module QR code.<br> <b>Hint:</b> try scanning with a dedicated QR app at different distances, or putting it in CyberChef.
+  </sub>
+</p>
 
 ---
 
