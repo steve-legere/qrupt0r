@@ -43,7 +43,7 @@ The result is a QR code that:
 
 ---
 
-## ⚠️ Security Considerations
+## Security Considerations
 
 Dual-module QR codes highlight the gap between:
 
@@ -59,7 +59,7 @@ This makes them useful for:
 
 ---
 
-## 📦 Requirements
+## Requirements
 
 - Python **3.9+**
 - Recommended: virtual environment (`venv`, `conda`, etc.)
@@ -81,7 +81,7 @@ pip install -r requirements.txt
 
 ---
 
-## ⚙️ CLI Options
+## CLI Options
 
 Usage:
 
@@ -110,7 +110,7 @@ qrupt0r.py [OPTIONS] PRIMARY_URL OVERLAY_URL
 
 ---
 
-## 🖼️ Examples
+## Examples
 
 ### Partial Difference (minor variation)
 
@@ -140,7 +140,7 @@ python qrupt0r.py -o example-full.png https://www.example.com/3 https://www.exam
 
 ---
 
-## 🔬 Use Cases
+## Use Cases
 
 - QR code scanner robustness testing
 - Email security gateway evaluation (QR phishing detection)
@@ -150,7 +150,7 @@ python qrupt0r.py -o example-full.png https://www.example.com/3 https://www.exam
 
 ---
 
-## 📚 Reference
+## Reference
 
 Based on published research:
 
