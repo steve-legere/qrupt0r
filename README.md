@@ -28,6 +28,14 @@ QR code scanners and security systems handle ambiguous or adversarial inputs.
 
 ---
 
+## Research Paper
+
+The published research paper is available here:
+
+> https://www.sans.org/white-papers/bypassing-qr-code-scanners-enterprise-email-gateways
+
+---
+
 ## How it Works
 
 qrupt0r generates two QR codes from user input, then merges them using a **module-level overlay technique**:
